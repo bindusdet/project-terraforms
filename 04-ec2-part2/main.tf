@@ -8,7 +8,6 @@ resource "aws_instace" "myinstance" {
     security_groups = [aws_security_group.webtraffic.id]    
 }
 
-
 resource "aws_security_group" "webtraffic" {
     name = "allow https bin26"
 #inbound rule
